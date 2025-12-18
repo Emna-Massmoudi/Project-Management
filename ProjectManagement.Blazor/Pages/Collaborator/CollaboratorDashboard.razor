@@ -1,0 +1,51 @@
+﻿@page "/collab/dashboard"
+@inject TaskService TaskService
+
+<RoleGuard RequiredRole="Collaborator" />
+
+<h2 class="title">Tableau de bord - Collaborateur</h2>
+
+@if (loading)
+{
+    <p>Chargement...</p>
+}
+else
+{
+    <div class="dashboard-grid">
+
+        <div class="card stat">
+            <h3>@taskCount</h3>
+            <p>Tâches assignées</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@completed</h3>
+            <p>Terminées</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@progressAvg %</h3>
+            <p>Progression moyenne</p>
+        </div>
+
+    </div>
+}
+
+@code {
+    bool loading = true;
+
+    int taskCount;
+    int completed;
+    int progressAvg;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var tasks = await TaskService.GetMyTasks() ?? new List<TaskDto>();
+
+        taskCount = tasks.Count;
+        completed = tasks.Count(t => t.Progress == 100);
+        progressAvg = tasks.Count == 0 ? 0 : (int)tasks.Average(t => t.Progress);
+
+        loading = false;
+    }
+}

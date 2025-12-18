@@ -1,0 +1,38 @@
+﻿@using ProjectManagement.Blazor.DTO
+@using ProjectManagement.Blazor.Services
+@inject UserService UserService
+
+<div class="modal-backdrop">
+    <div class="modal">
+        <h4>Modifier utilisateur</h4>
+
+        <input class="form-control mb-2" @bind="User.FullName" />
+        <input class="form-control mb-2" @bind="User.Email" />
+
+        <select class="form-control mb-2" @bind="User.Role">
+            <option value="Client">Client</option>
+            <option value="Collaborator">Collaborateur</option>
+            <option value="Admin">Admin</option>
+        </select>
+
+        <button class="btn btn-success w-100" @onclick="Save">Enregistrer</button>
+        <button class="btn btn-secondary w-100 mt-2" @onclick="OnClose">Annuler</button>
+    </div>
+</div>
+
+@code {
+    [Parameter] public AdminUpdateUserDto User { get; set; }
+    [Parameter] public EventCallback OnClose { get; set; }
+    [Parameter] public EventCallback OnSaved { get; set; }
+
+    async Task Save()
+    {
+        bool ok = await UserService.Update(User);
+
+        if (!ok)
+            return;
+
+        await OnSaved.InvokeAsync();
+        await OnClose.InvokeAsync();
+    }
+}

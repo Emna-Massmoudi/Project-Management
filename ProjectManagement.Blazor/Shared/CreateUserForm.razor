@@ -1,0 +1,33 @@
+﻿@using ProjectManagement.Blazor.DTO
+@inject UserService UserService
+
+<div class="modal-backdrop">
+    <div class="modal">
+        <h4>Créer utilisateur</h4>
+
+        <input class="form-control mb-2" placeholder="Nom complet" @bind="model.FullName" />
+        <input class="form-control mb-2" placeholder="Email" @bind="model.Email" />
+        <input class="form-control mb-2" type="password" placeholder="Mot de passe" @bind="model.Password" />
+
+        <button class="btn btn-success w-100" @onclick="Save">Enregistrer</button>
+        <button class="btn btn-secondary w-100 mt-2" @onclick="OnClose">Annuler</button>
+    </div>
+</div>
+
+@code {
+    AdminCreateUserDto model = new() { Role = "Collaborator" };   // 🔥 rôle fixé automatiquement
+
+    [Parameter] public EventCallback OnClose { get; set; }
+    [Parameter] public EventCallback OnSaved { get; set; }
+
+    async Task Save()
+    {
+        bool ok = await UserService.Create(model);
+
+        if (!ok)
+            return;
+
+        await OnSaved.InvokeAsync();
+        await OnClose.InvokeAsync();
+    }
+}

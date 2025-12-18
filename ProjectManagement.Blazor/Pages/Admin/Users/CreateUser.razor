@@ -1,0 +1,57 @@
+﻿@page "/admin/users/create"
+@inject UserService UserService
+@inject NavigationManager Nav
+@using ProjectManagement.Blazor.DTO
+
+<h2>Créer un collaborateur</h2>
+
+<div class="card p-4" style="max-width:500px; margin:auto;">
+
+    <div class="mb-3">
+        <label>Nom complet</label>
+        <input class="form-control" @bind="model.FullName" />
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+        <input class="form-control" @bind="model.Email" />
+    </div>
+
+    <div class="mb-3">
+        <label>Mot de passe</label>
+        <input class="form-control" type="password" @bind="model.Password" />
+    </div>
+
+    @if (error != null)
+    {
+        <div class="alert alert-danger">@error</div>
+    }
+
+    <button class="btn btn-success w-100" @onclick="Create">
+        Créer le collaborateur
+    </button>
+
+    <button class="btn btn-secondary w-100 mt-2" @onclick="GoBack">
+        Retour
+    </button>
+</div>
+
+@code {
+    AdminCreateUserDto model = new();
+    string? error;
+
+    async Task Create()
+    {
+        bool ok = await UserService.Create(model);
+
+        if (!ok)
+        {
+            error = "Erreur lors de la création.";
+            return;
+        }
+
+        Nav.NavigateTo("/admin/users", true);
+    }
+
+    void GoBack() => Nav.NavigateTo("/admin/users");
+}

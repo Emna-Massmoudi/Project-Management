@@ -1,0 +1,75 @@
+﻿@page "/client/dashboard"
+@inject ClientRequestService RequestService
+@inject AuthService Auth
+
+<RoleGuard RequiredRole="Client" />
+
+<h2 class="title">Tableau de bord - Client</h2>
+
+@if (loading)
+{
+    <p>Chargement...</p>
+}
+else
+{
+    <div class="dashboard-grid">
+
+        <div class="card stat">
+            <h3>@myRequests</h3>
+            <p>Mes demandes</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@pending</h3>
+            <p>Demandes en attente</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@accepted</h3>
+            <p>Demandes acceptées</p>
+        </div>
+
+    </div>
+}
+
+@code {
+    bool loading = true;
+
+    int myRequests;
+    int pending;
+    int accepted;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var id = await Auth.GetUserId() ?? 0;
+
+        var list = await RequestService.GetMyRequests(id);
+        myRequests = list.Count;
+        pending = list.Count(x => x.Status == "Pending");
+        accepted = list.Count(x => x.Status == "Accepted");
+
+        loading = false;
+    }
+}
+
+<style>
+    .dashboard-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .stat {
+        padding: 20px;
+        background: #fff;
+        border-radius: 8px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,.1);
+    }
+
+    .stat h3 {
+        font-size: 32px;
+        margin: 0;
+        color: #4c4cff;
+    }
+</style>

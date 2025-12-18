@@ -1,0 +1,87 @@
+﻿@page "/admin/users/edit/{id:int}"
+@inject UserService UserService
+@inject NavigationManager Nav
+@using ProjectManagement.Blazor.DTO
+
+<h2>Modifier un utilisateur</h2>
+
+@if (model == null)
+{
+    <p>Chargement...</p>
+}
+else
+{
+    <div class="card p-4" style="max-width:450px; margin:auto;">
+
+        <div class="mb-3">
+            <label>Nom complet</label>
+            <input class="form-control" @bind="model.FullName" />
+        </div>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input class="form-control" type="email" @bind="model.Email" />
+        </div>
+
+        <div class="mb-3">
+            <label>Rôle</label>
+            <select class="form-control" @bind="model.Role">
+                <option value="Admin">Admin</option>
+                <option value="Client">Client</option>
+                <option value="Collaborator">Collaborateur</option>
+            </select>
+        </div>
+
+        <button class="btn btn-success w-100" @onclick="Save">
+            Enregistrer
+        </button>
+
+        <button class="btn btn-secondary w-100 mt-2" @onclick="GoBack">
+            Retour à la liste
+        </button>
+    </div>
+}
+
+@code {
+    [Parameter] public int id { get; set; }
+
+    AdminUpdateUserDto? model;
+    string? error;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var user = await UserService.GetById(id);
+        if (user == null)
+        {
+            error = "Utilisateur introuvable";
+            return;
+        }
+
+        // Convertir en UpdateUserDto
+        model = new AdminUpdateUserDto
+        {
+            Id = user.Id,
+            FullName = user.FullName,
+            Email = user.Email,
+            Role = user.Role
+        };
+    }
+
+    async Task Save()
+    {
+        bool ok = await UserService.Update(model);
+
+        if (!ok)
+        {
+            error = "Échec de la mise à jour.";
+            return;
+        }
+
+        Nav.NavigateTo("/admin/users");
+    }
+
+    void GoBack()
+    {
+        Nav.NavigateTo("/admin/users");
+    }
+}

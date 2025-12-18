@@ -1,0 +1,495 @@
+﻿@page "/login"
+@inject AuthService Auth
+@inject NavigationManager Nav
+@inject IJSRuntime JSRuntime
+
+<div class="auth-container">
+    <div class="auth-card">
+
+        <div class="auth-header">
+            <div class="auth-icon">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h2 class="auth-title">Connexion</h2>
+            <p class="auth-subtitle">Connectez-vous à votre espace personnel</p>
+        </div>
+
+        @if (error != null)
+        {
+            <div class="alert alert-danger">
+                <i class="fas fa-exclamation-circle"></i>
+                <span>@error</span>
+            </div>
+        }
+
+        <div class="form-group">
+            <label class="form-label">
+                <i class="fas fa-envelope"></i>
+                Email
+            </label>
+            <input class="form-control"
+                   @bind="email"
+                   @oninput="ClearError"
+                   type="email"
+                   placeholder="exemple@email.com"
+                   required />
+        </div>
+
+        <div class="form-group">
+            <div class="d-flex justify-content-between align-items-center">
+                <label class="form-label">
+                    <i class="fas fa-lock"></i>
+                    Mot de passe
+                </label>
+                <a href="#" class="forgot-link"
+                   @onclick="ForgotPassword">
+                    Mot de passe oublié ?
+                </a>
+            </div>
+            <div class="input-group">
+                <input class="form-control"
+                       @bind="password"
+                       @oninput="ClearError"
+                       type="@(showPassword ? "text" : "password")"
+                       placeholder="Votre mot de passe"
+                       required />
+                <button type="button"
+                        class="btn-toggle"
+                        @onclick="TogglePasswordVisibility">
+                    <i class="fas @(showPassword ? "fa-eye-slash" : "fa-eye")"></i>
+                </button>
+            </div>
+        </div>
+
+        <button class="btn btn-primary"
+                @onclick="LoginUser"
+                disabled="@isLoading">
+            @if (isLoading)
+            {
+                <i class="fas fa-spinner fa-spin"></i>
+                <span>Connexion en cours...</span>
+            }
+            else
+            {
+                <i class="fas fa-sign-in-alt"></i>
+                <span>Se connecter</span>
+            }
+        </button>
+
+        <div class="divider">
+            <span>ou</span>
+        </div>
+
+        <div class="auth-footer">
+            <p>Nouveau sur la plateforme ?</p>
+            <button class="btn btn-secondary"
+                    @onclick="@(() => Nav.NavigateTo("/register"))">
+                <i class="fas fa-user-plus"></i>
+                Créer un compte
+            </button>
+        </div>
+
+    </div>
+</div>
+
+@code {
+    private string email = "";
+    private string password = "";
+    private string? error;
+    private bool isLoading = false;
+    private bool showPassword = false;
+
+    private void ClearError() => error = null;
+
+    private void TogglePasswordVisibility() => showPassword = !showPassword;
+
+    private async Task ForgotPassword()
+    {
+        if (string.IsNullOrWhiteSpace(email))
+        {
+            error = "Veuillez saisir votre email pour réinitialiser le mot de passe";
+            return;
+        }
+        await JSRuntime.InvokeVoidAsync("alert", $"Lien de réinitialisation envoyé à {email}");
+    }
+
+    private async Task LoginUser()
+    {
+        if (string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(password))
+        {
+            error = "Veuillez remplir tous les champs";
+            return;
+        }
+
+        isLoading = true;
+        error = null;
+
+        try
+        {
+            var ok = await Auth.Login(email, password);
+
+            if (!ok)
+            {
+                error = "Email ou mot de passe incorrect. Veuillez réessayer.";
+            }
+            else
+            {
+                Nav.NavigateTo("/", true);
+            }
+        }
+        catch (Exception ex)
+        {
+            error = "Une erreur est survenue lors de la connexion.";
+            Console.Error.WriteLine($"Login error: {ex.Message}");
+        }
+        finally
+        {
+            isLoading = false;
+        }
+    }
+}
+
+<style>
+    /* Variables globales */
+    :root {
+        --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        --text-dark: #1a202c;
+        --text-light: #718096;
+        --text-muted: #a0aec0;
+        --success-color: #48bb78;
+        --error-color: #f56565;
+        --warning-color: #ed8936;
+        --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+        --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+        --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 16px;
+        --transition: all 0.3s ease;
+    }
+
+    /* Conteneur principal */
+    .auth-container {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        padding: 20px;
+        animation: fadeIn 0.5s ease;
+    }
+
+    /* Carte d'authentification */
+    .auth-card {
+        width: 100%;
+        max-width: 450px;
+        background: white;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-lg);
+        padding: 40px;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(102, 126, 234, 0.1);
+    }
+
+        .auth-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--primary-gradient);
+            border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        }
+
+    /* En-tête */
+    .auth-header {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .auth-icon {
+        font-size: 3rem;
+        margin-bottom: 15px;
+        background: var(--primary-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        display: inline-block;
+    }
+
+    .auth-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--text-dark);
+        margin-bottom: 8px;
+    }
+
+    .auth-subtitle {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin: 0;
+    }
+
+    /* Alertes */
+    .alert {
+        padding: 12px 16px;
+        border-radius: var(--radius-sm);
+        margin-bottom: 25px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        animation: slideIn 0.3s ease;
+    }
+
+    .alert-danger {
+        background: linear-gradient(135deg, #fed7d7 0%, #feb2b2 100%);
+        border: 1px solid #fc8181;
+        color: #c53030;
+    }
+
+    .alert i {
+        font-size: 1.1rem;
+    }
+
+    /* Formulaires */
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    .form-label {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+        color: var(--text-dark);
+        margin-bottom: 8px;
+        font-size: 0.95rem;
+    }
+
+        .form-label i {
+            color: #667eea;
+            width: 16px;
+            text-align: center;
+        }
+
+    /* Groupe d'input pour mot de passe */
+    .input-group {
+        display: flex;
+        position: relative;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid #e2e8f0;
+        border-radius: var(--radius-sm);
+        font-size: 1rem;
+        transition: var(--transition);
+        background: white;
+    }
+
+        .form-control:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-control::placeholder {
+            color: #cbd5e0;
+        }
+
+    /* Bouton toggle mot de passe */
+    .btn-toggle {
+        position: absolute;
+        right: 0;
+        top: 0;
+        height: 100%;
+        padding: 0 15px;
+        background: transparent;
+        border: none;
+        color: #718096;
+        cursor: pointer;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .btn-toggle:hover {
+            color: #667eea;
+        }
+
+    /* Lien mot de passe oublié */
+    .forgot-link {
+        font-size: 0.85rem;
+        color: #667eea;
+        text-decoration: none;
+        font-weight: 500;
+        transition: var(--transition);
+    }
+
+        .forgot-link:hover {
+            text-decoration: underline;
+            color: #764ba2;
+        }
+
+    /* Divider */
+    .divider {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        margin: 25px 0;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+    }
+
+        .divider::before,
+        .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .divider span {
+            padding: 0 15px;
+        }
+
+    /* Boutons */
+    .btn {
+        width: 100%;
+        padding: 14px;
+        border-radius: var(--radius-md);
+        font-weight: 600;
+        font-size: 1rem;
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .btn-primary {
+        background: var(--primary-gradient);
+        color: white;
+        box-shadow: var(--shadow-md);
+    }
+
+        .btn-primary:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+    .btn-secondary {
+        background: white;
+        color: var(--text-dark);
+        border: 2px solid #e2e8f0;
+        box-shadow: var(--shadow-sm);
+    }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            border-color: #667eea;
+            box-shadow: var(--shadow-md);
+        }
+
+    /* Footer */
+    .auth-footer {
+        margin-top: 25px;
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid #e2e8f0;
+    }
+
+        .auth-footer p {
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+    /* Animations */
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+    @@keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Spinner */
+    .fa-spinner {
+        animation: spin 1s linear infinite;
+    }
+
+    @@keyframes spin {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    /* Responsive */
+    @@media (max-width: 768px) {
+        .auth-card {
+            padding: 30px 25px;
+            max-width: 400px;
+        }
+
+        .auth-title {
+            font-size: 1.6rem;
+        }
+
+        .auth-icon {
+            font-size: 2.5rem;
+        }
+    }
+
+    @@media (max-width: 480px) {
+        .auth-container {
+            padding: 15px;
+        }
+
+        .auth-card {
+            padding: 25px 20px;
+            border-radius: var(--radius-md);
+        }
+
+        .auth-title {
+            font-size: 1.4rem;
+        }
+
+        .btn {
+            padding: 12px;
+        }
+
+        .forgot-link {
+            font-size: 0.8rem;
+        }
+    }
+</style>

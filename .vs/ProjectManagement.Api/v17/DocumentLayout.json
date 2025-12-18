@@ -1,0 +1,1538 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\projectdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\projectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\projects\\projectdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\projects\\projectdetails.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\projects\\projects.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\projects\\projects.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\collaborator\\mytasks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\collaborator\\mytasks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\createrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\createrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\tasks\\creat.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\tasks\\creat.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\tasks\\tasks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\tasks\\tasks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjectManagementDb/True/SqlTable/dbo.Projects.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\client\\requests.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\client\\requests.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\clientrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\clientrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\controllers\\clientrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\controllers\\clientrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\metier\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|solutionrelative:metier\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\metier\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|solutionrelative:metier\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\projectdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\projectdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\iclientrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\iclientrequestrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\metier\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|solutionrelative:metier\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\metier\\clientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|solutionrelative:metier\\clientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\client\\createrequest.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\client\\createrequest.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\metier\\taskcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|solutionrelative:metier\\taskcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\metier\\taskstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFEBA4D2-051D-4ED2-A02F-4E39B7786C18}|metier\\metier.csproj|solutionrelative:metier\\taskstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\tasks\\edittask.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\tasks\\edittask.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\clientrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\clientrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\taskcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\taskcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\projectmanagement.blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\projectmanagement.blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\updatetaskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\updatetaskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\controllers\\taskcommentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\controllers\\taskcommentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\createtaskcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\createtaskcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\shared\\taskcomments.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\shared\\taskcomments.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\services\\taskcommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\services\\taskcommentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\taskcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\taskcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\collaborator\\collaboratordashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\collaborator\\collaboratordashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\enums\\taskstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\enums\\taskstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\clientrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\clientrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\taskcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\taskcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\itaskcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\itaskcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\shared\\edituserform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\shared\\edituserform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251216171542_AddTaskComments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProjectManagement.Api\\Migrations\\20251216171542_AddTaskComments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\authuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\authuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\authuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\authuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\requests\\requests.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\requests\\requests.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\register.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\projects\\editproject.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\projects\\editproject.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\admindashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\admindashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\users\\users.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\users\\users.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\users\\edituser.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\users\\edituser.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\users\\createuser.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\users\\createuser.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\shared\\createuserform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\shared\\createuserform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\admincreateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\admincreateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\adminupdateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\adminupdateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\shared\\roleguard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\shared\\roleguard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\client\\clientdashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\client\\clientdashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\dto\\registerclientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\dto\\registerclientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\pages\\admin\\tasks\\tasks.razor||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\pages\\admin\\tasks\\tasks.razor||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.blazor\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3308CABC-6855-48A8-ABB4-480C63E71D44}|ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj|solutionrelative:projectmanagement.blazor\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\198bf116f7049a2e3e03f29a33fa5180331819d2741ad4116d0479027e6bf834\\PhysicalFileProvider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\repositories\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\repositories\\iprojectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\migrations\\20251216183009_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\migrations\\20251216183009_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|c:\\2\u00E9meing\\.net\\projectmanagement.api\\projectmanagement.api\\migrations\\20251218190323_removeprojectstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE2B88B-BCC0-4C71-B654-A53C62948845}|ProjectManagement.Api\\ProjectManagement.Api.csproj|solutionrelative:projectmanagement.api\\migrations\\20251218190323_removeprojectstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAswJcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:49:30.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\ProjectRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\ProjectRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\ProjectRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\ProjectRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswDwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:40:38.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\ProjectDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\ProjectDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\ProjectDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T18:46:07.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProjectDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\ProjectDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\ProjectDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\ProjectDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\ProjectDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA7wBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T00:03:28.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectDetails.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Projects\\ProjectDetails.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Projects\\ProjectDetails.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Projects\\ProjectDetails.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Projects\\ProjectDetails.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T12:59:24.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Projects.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Projects\\Projects.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Projects\\Projects.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Projects\\Projects.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Projects\\Projects.razor",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T22:35:05.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateRequestDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\CreateRequestDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\CreateRequestDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\CreateRequestDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\CreateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T22:28:51.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\UserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\UserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T18:48:09.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAADwv6cAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:43:52.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Creat.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Creat.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Creat.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Creat.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Creat.razor",
+              "ViewState": "AgIAAF8BAAAAAAAAAAAYwIIBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-18T11:44:18.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Tasks.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T20:14:43.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyTasks.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Collaborator\\MyTasks.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Collaborator\\MyTasks.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Collaborator\\MyTasks.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Collaborator\\MyTasks.razor",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwD8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T22:36:20.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Program.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Program.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:50:13.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Requests.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Client\\Requests.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Client\\Requests.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Client\\Requests.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Client\\Requests.razor",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAEIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T22:33:09.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dbo.Projects [Donn\u00E9es]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjectManagementDb/True/SqlTable/dbo.Projects.sql",
+              "ToolTip": "dbo.Projects [Donn\u00E9es]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-18T19:32:52.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Services\\ProjectService.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\ProjectService.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Services\\ProjectService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T22:13:15.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ClientRequestRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\ClientRequestRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\ClientRequestRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\ClientRequestRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\ClientRequestRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:38:54.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "20251218190323_RemoveProjectStatus.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251218190323_RemoveProjectStatus.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Migrations\\20251218190323_RemoveProjectStatus.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251218190323_RemoveProjectStatus.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Migrations\\20251218190323_RemoveProjectStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T19:03:23.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClientRequestController.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\ClientRequestController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Controllers\\ClientRequestController.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\ClientRequestController.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Controllers\\ClientRequestController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAgwF0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:42:40.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\appsettings.json",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\appsettings.json",
+              "RelativeToolTip": "ProjectManagement.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-07T21:46:03.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\Project.cs",
+              "RelativeDocumentMoniker": "metier\\Project.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\Project.cs",
+              "RelativeToolTip": "metier\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:35:56.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProjectDetailsDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\ProjectDetailsDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\ProjectDetailsDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\ProjectDetailsDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\ProjectDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T17:49:40.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IClientRequestRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\IClientRequestRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\IClientRequestRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\IClientRequestRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\IClientRequestRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:38:25.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\TaskItem.cs",
+              "RelativeDocumentMoniker": "metier\\TaskItem.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\TaskItem.cs",
+              "RelativeToolTip": "metier\\TaskItem.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:36:15.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\User.cs",
+              "RelativeDocumentMoniker": "metier\\User.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\User.cs",
+              "RelativeToolTip": "metier\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:34:55.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvzkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:43:50.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClientRequest.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\ClientRequest.cs",
+              "RelativeDocumentMoniker": "metier\\ClientRequest.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\ClientRequest.cs",
+              "RelativeToolTip": "metier\\ClientRequest.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAwwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T21:36:30.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAwwFMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:37:36.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CreateRequest.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Client\\CreateRequest.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Client\\CreateRequest.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Client\\CreateRequest.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Client\\CreateRequest.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T22:31:36.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TaskComment.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\TaskComment.cs",
+              "RelativeDocumentMoniker": "metier\\TaskComment.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\TaskComment.cs",
+              "RelativeToolTip": "metier\\TaskComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:59:32.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TaskState.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\TaskState.cs",
+              "RelativeDocumentMoniker": "metier\\TaskState.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\metier\\TaskState.cs",
+              "RelativeToolTip": "metier\\TaskState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T11:49:58.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "EditTask.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\EditTask.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\EditTask.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\EditTask.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\EditTask.razor",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T12:55:52.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ClientRequestDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\ClientRequestDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\ClientRequestDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\ClientRequestDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\ClientRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T23:02:03.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TaskCommentDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\TaskCommentDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\TaskCommentDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\TaskCommentDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\TaskCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:32:05.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProjectManagement.Blazor.csproj",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj",
+              "RelativeToolTip": "ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-10T23:47:53.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\TaskDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\TaskDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\TaskDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:08:37.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateTaskStatusDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\UpdateTaskStatusDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\UpdateTaskStatusDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\UpdateTaskStatusDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\UpdateTaskStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T11:09:22.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Services\\TaskService.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\TaskService.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Services\\TaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T22:13:40.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\TaskDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\TaskDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\TaskDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T00:20:21.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "TaskComments.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\TaskComments.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Shared\\TaskComments.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\TaskComments.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Shared\\TaskComments.razor",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T18:52:58.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TaskCommentService.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\TaskCommentService.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Services\\TaskCommentService.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\TaskCommentService.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Services\\TaskCommentService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:51:24.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TaskCommentDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\TaskCommentDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\TaskCommentDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\TaskCommentDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\TaskCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:50:36.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TaskCommentController.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\TaskCommentController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Controllers\\TaskCommentController.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\TaskCommentController.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Controllers\\TaskCommentController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:44:55.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateTaskCommentDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\CreateTaskCommentDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\CreateTaskCommentDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\CreateTaskCommentDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\CreateTaskCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:51:15.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:43:27.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAADwv28AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:23:40.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CollaboratorDashboard.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Collaborator\\CollaboratorDashboard.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Collaborator\\CollaboratorDashboard.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Collaborator\\CollaboratorDashboard.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Collaborator\\CollaboratorDashboard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T12:25:00.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ClientRequestDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\ClientRequestDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\ClientRequestDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\ClientRequestDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\ClientRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T22:25:39.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TaskState.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Enums\\TaskState.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Enums\\TaskState.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Enums\\TaskState.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Enums\\TaskState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:27:11.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Login.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Login.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:14:24.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TaskCommentRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\TaskCommentRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\TaskCommentRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\TaskCommentRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\TaskCommentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:15:10.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Program.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Program.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Program.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T01:33:17.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Services\\AuthService.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\AuthService.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Services\\AuthService.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAQwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T01:38:15.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ITaskCommentRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\ITaskCommentRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\ITaskCommentRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\ITaskCommentRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\ITaskCommentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:13:41.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EditUserForm.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\EditUserForm.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Shared\\EditUserForm.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\EditUserForm.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Shared\\EditUserForm.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T00:21:24.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "20251216183009_InitialCreate.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251216183009_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Migrations\\20251216183009_InitialCreate.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251216183009_InitialCreate.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Migrations\\20251216183009_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T18:30:09.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20251216171542_AddTaskComments.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251216171542_AddTaskComments.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Migrations\\20251216171542_AddTaskComments.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Migrations\\20251216171542_AddTaskComments.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Migrations\\20251216171542_AddTaskComments.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T17:15:42.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AuthUserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\AuthUserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\AuthUserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\AuthUserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\AuthUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T22:59:25.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AuthUserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\AuthUserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\AuthUserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\AuthUserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\AuthUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T12:08:00.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\UserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\UserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:00:11.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Requests.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Requests\\Requests.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Requests\\Requests.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Requests\\Requests.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Requests\\Requests.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T22:34:18.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Register.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Register.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Register.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Register.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Register.razor",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T20:42:55.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "EditProject.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Projects\\EditProject.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Projects\\EditProject.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Projects\\EditProject.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Projects\\EditProject.razor",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T12:39:15.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Services\\UserService.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Services\\UserService.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Services\\UserService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T22:14:16.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T23:21:45.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "AdminDashboard.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\AdminDashboard.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\AdminDashboard.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\AdminDashboard.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\AdminDashboard.razor",
+              "ViewState": "AgIAAHEAAAAAAAAAAADwv5kAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T00:28:21.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T23:20:13.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\CreateTaskDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\CreateTaskDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:04:43.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Users.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Users\\Users.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Users\\Users.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Users\\Users.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Users\\Users.razor",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T00:27:40.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\CreateUserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\CreateUserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:50:31.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "EditUser.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Users\\EditUser.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Users\\EditUser.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Users\\EditUser.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Users\\EditUser.razor",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T16:08:15.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CreateUser.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Users\\CreateUser.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Users\\CreateUser.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Users\\CreateUser.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Users\\CreateUser.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T13:18:21.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CreateUserForm.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\CreateUserForm.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Shared\\CreateUserForm.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\CreateUserForm.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Shared\\CreateUserForm.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T00:20:46.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "ProjectManagement.Blazor\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAEcCAAAAAAAAAAAAAGQCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-12T12:24:00.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\_Imports.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\_Imports.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\_Imports.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T15:06:15.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AdminCreateUserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\AdminCreateUserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\AdminCreateUserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\AdminCreateUserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\AdminCreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T13:32:02.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABYBAAAAAAAAAAAmwDABAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T01:55:09.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T23:18:01.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-10T23:47:11.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AdminUpdateUserDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\AdminUpdateUserDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\AdminUpdateUserDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\AdminUpdateUserDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\AdminUpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:17:52.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "RoleGuard.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\RoleGuard.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Shared\\RoleGuard.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Shared\\RoleGuard.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Shared\\RoleGuard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T22:52:53.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T02:15:07.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "ClientDashboard.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Client\\ClientDashboard.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Client\\ClientDashboard.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Client\\ClientDashboard.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Client\\ClientDashboard.razor",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAYwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T00:28:55.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "AdminDashboardDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\AdminDashboardDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\AdminDashboardDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\AdminDashboardDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\AdminDashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T21:03:44.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "RegisterClientDto.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\RegisterClientDto.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\DTO\\RegisterClientDto.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\DTO\\RegisterClientDto.cs",
+              "RelativeToolTip": "ProjectManagement.Blazor\\DTO\\RegisterClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T13:44:08.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Tasks.razor",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "RelativeToolTip": "ProjectManagement.Blazor\\Pages\\Admin\\Tasks\\Tasks.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T12:51:46.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "ProjectManagement.Blazor\\wwwroot\\index.html",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Blazor\\wwwroot\\index.html",
+              "RelativeToolTip": "ProjectManagement.Blazor\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-09T02:04:08.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "IProjectRepository.cs",
+              "DocumentMoniker": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\IProjectRepository.cs",
+              "RelativeDocumentMoniker": "ProjectManagement.Api\\Repositories\\IProjectRepository.cs",
+              "ToolTip": "C:\\2\u00E9meIng\\.NET\\ProjectManagement.Api\\ProjectManagement.Api\\Repositories\\IProjectRepository.cs",
+              "RelativeToolTip": "ProjectManagement.Api\\Repositories\\IProjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T22:39:58.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "PhysicalFileProvider.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\198bf116f7049a2e3e03f29a33fa5180331819d2741ad4116d0479027e6bf834\\PhysicalFileProvider.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\198bf116f7049a2e3e03f29a33fa5180331819d2741ad4116d0479027e6bf834\\PhysicalFileProvider.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\198bf116f7049a2e3e03f29a33fa5180331819d2741ad4116d0479027e6bf834\\PhysicalFileProvider.cs",
+              "RelativeToolTip": "..\\..\\..\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\198bf116f7049a2e3e03f29a33fa5180331819d2741ad4116d0479027e6bf834\\PhysicalFileProvider.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAcwGsAAAADAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T00:17:07.66Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "Nouveau profil",
+    "Projects": [
+      {
+        "Path": "ProjectManagement.Api\\ProjectManagement.Api.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "ProjectManagement.Blazor\\ProjectManagement.Blazor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

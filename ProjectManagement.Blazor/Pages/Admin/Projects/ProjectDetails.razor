@@ -1,0 +1,160 @@
+﻿@page "/admin/project/{ProjectId:int}"
+@using ProjectManagement.Blazor.DTO
+@inject ProjectService ProjectService
+@inject TaskService TaskService
+@inject UserService UserService
+@inject NavigationManager Nav
+@using metier;
+
+<RoleGuard RequiredRole="Admin" />
+
+<h3>Détails du projet</h3>
+
+@if (project == null)
+{
+    <p>Chargement...</p>
+}
+else
+{
+    <div class="card mb-4 p-3">
+        <h4>@project.Name</h4>
+        <p>@project.Description</p>
+
+        <p><strong>Client :</strong> @project.Client?.FullName</p>
+
+        <p>
+            <strong>Assigné à :</strong>
+            @(project.AssignedUser?.FullName ?? "Non assigné")
+        </p>
+
+
+        <p><strong>Statut :</strong> @project.Status</p>
+
+        <p><strong>Progression :</strong> @project.Progress %</p>
+
+        <button class="btn btn-secondary" @onclick="Back">
+            ⬅ Retour
+        </button>
+    </div>
+
+    <div class="card p-3 mb-4">
+        <h5>Tâches du projet</h5>
+
+        @if (tasks == null)
+        {
+            <p>Chargement...</p>
+        }
+        else if (!tasks.Any())
+        {
+            <p>Aucune tâche.</p>
+        }
+        else
+        {
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Titre</th>
+                        <th>Collaborateur</th>
+                        <th>Progression</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var t in tasks)
+                    {
+                        <tr>
+                            <td>@t.Title</td>
+                            <td>@(t.AssignedUserName ?? "—")</td>
+
+                            <td>@t.Progress %</td>
+                            <td>
+                                <button class="btn btn-warning btn-sm me-2"
+                                        @onclick="() => EditTask(t.Id)">
+                                    Modifier
+                                </button>
+
+                                <button class="btn btn-danger btn-sm"
+                                        @onclick="() => DeleteTask(t.Id)">
+                                    Supprimer
+                                </button>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        }
+    </div>
+
+    <!-- AJOUT TÂCHE -->
+    <div class="card p-3">
+        <h5>Ajouter une nouvelle tâche</h5>
+
+        <input class="form-control mb-2" placeholder="Titre" @bind="newTask.Title" />
+    <textarea class="form-control mb-2" placeholder="Description" @bind="newTask.Description"></textarea>
+
+        <select class="form-control mb-2" @bind="newTask.AssignedUserId">
+            <option value="">-- Sélectionner collaborateur --</option>
+            @foreach (var c in collaborators)
+            {
+                <option value="@c.Id">@c.FullName</option>
+            }
+        </select>
+
+        <button class="btn btn-primary" @onclick="CreateTask">
+            Ajouter
+        </button>
+
+
+        
+    </div>
+}
+
+@code {
+    [Parameter] public int ProjectId { get; set; }
+
+    ProjectDto? project;
+    List<TaskDto>? tasks;
+
+    TaskDto newTask = new();
+
+    List<AuthUserDto> collaborators = new();
+
+
+    protected override async Task OnInitializedAsync()
+    {
+        project = await ProjectService.GetById(ProjectId);
+        tasks = await TaskService.GetByProject(ProjectId);
+
+        var users = await UserService.GetAllUsers();
+        collaborators = users.Where(u => u.Role == "Collaborator").ToList();
+    }
+
+    void Back()
+    {
+        Nav.NavigateTo("/admin/projects");
+    }
+
+    void EditTask(int id)
+    {
+        Nav.NavigateTo($"/admin/tasks/edit/{id}");
+    }
+
+    async Task DeleteTask(int id)
+    {
+        await TaskService.Delete(id);
+        tasks = await TaskService.GetByProject(ProjectId);
+    }
+
+    async Task CreateTask()
+    {
+        newTask.ProjectId = ProjectId;
+        newTask.Status = TaskState.ToDo;
+
+
+        await TaskService.Create(newTask);
+
+        newTask = new TaskDto();
+        tasks = await TaskService.GetByProject(ProjectId);
+    }
+
+}

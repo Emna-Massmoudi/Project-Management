@@ -1,0 +1,86 @@
+﻿@page "/admin/tasks"
+@using ProjectManagement.Blazor.DTO
+@inject TaskService TaskService
+@inject NavigationManager Nav
+
+<RoleGuard RequiredRole="Admin" />
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h3>Gestion des tâches</h3>
+
+    <button class="btn btn-primary" @onclick="GoToCreate">
+        ➕ Nouvelle tâche
+    </button>
+</div>
+
+@if (tasks == null)
+{
+    <p>Chargement...</p>
+}
+else if (!tasks.Any())
+{
+    <div class="alert alert-info">
+        Aucune tâche trouvée.
+    </div>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Titre</th>
+                <th>Projet</th>
+                <th>Collaborateur</th>
+                <th>Progression</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var t in tasks)
+            {
+                <tr>
+                    <td>@t.Title</td>
+                    <td>@t.ProjectName</td>
+                    <td>@(t.AssignedUserName ?? "—")</td>
+                    <td>@t.Progress %</td>
+                    <td>
+                        <button class="btn btn-warning btn-sm me-1"
+                                @onclick="() => Edit(t.Id)">
+                            Modifier
+                        </button>
+
+                        <button class="btn btn-danger btn-sm"
+                                @onclick="() => Delete(t.Id)">
+                            Supprimer
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    List<TaskDto>? tasks;
+
+    protected override async Task OnInitializedAsync()
+    {
+        tasks = await TaskService.GetAll();
+    }
+
+    void GoToCreate()
+    {
+        Nav.NavigateTo("/admin/tasks/create");
+    }
+
+    void Edit(int id)
+    {
+        Nav.NavigateTo($"/admin/tasks/edit/{id}");
+    }
+
+    async Task Delete(int id)
+    {
+        await TaskService.Delete(id);
+        tasks = await TaskService.GetAll();
+    }
+}

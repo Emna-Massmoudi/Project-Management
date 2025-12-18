@@ -1,0 +1,90 @@
+﻿@page "/admin/users"
+@using ProjectManagement.Blazor.DTO
+@inject UserService UserService
+@inject NavigationManager Nav
+
+<RoleGuard RequiredRole="Admin" />
+
+<h2 class="mb-3">Gestion des utilisateurs</h2>
+
+<button class="btn btn-primary mb-3"
+        @onclick='() => Nav.NavigateTo("/admin/users/create")'>
+    + Ajouter un collaborateur
+</button>
+
+@if (users == null)
+{
+    <p>Chargement...</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Nom complet</th>
+                <th>Email</th>
+                <th>Rôle</th>
+                <th style="width:180px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var u in users)
+        {
+            <tr>
+                <td>@u.FullName</td>
+                <td>@u.Email</td>
+                <td>@u.Role</td>
+                <td>
+                        <button class="btn btn-warning btn-sm"
+                                @onclick="() => Edit(u.Id)">
+                            Modifier
+                        </button>
+
+
+                    <button class="btn btn-danger btn-sm"
+                            @onclick="() => Delete(u.Id)">
+                        🗑 Supprimer
+                    </button>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+
+@if (editingUser != null)
+{
+    <EditUserForm User="editingUser" 
+                  OnClose="CloseEdit" 
+                  OnSaved="Load" />
+}
+
+@code {
+    List<AuthUserDto>? users;
+    AdminUpdateUserDto? editingUser;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Load();
+    }
+
+    async Task Load()
+    {
+        users = await UserService.GetAllUsers();
+    }
+
+    void Edit(int id)
+    {
+        Nav.NavigateTo($"/admin/users/edit/{id}");
+    }
+
+
+
+    void CloseEdit() => editingUser = null;
+
+    async Task Delete(int id)
+    {
+        await UserService.Delete(id);
+        await Load();
+    }
+}

@@ -1,0 +1,66 @@
+﻿@page "/admin/requests"
+@using ProjectManagement.Blazor.DTO
+@inject ClientRequestService RequestService
+
+<RoleGuard RequiredRole="Admin" />
+
+<h3>Demandes en attente</h3>
+
+@if (requests == null)
+{
+    <p>Chargement...</p>
+}
+else if (!requests.Any())
+{
+    <p>Aucune demande.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Client</th>
+                <th>Titre</th>
+                <th>Description</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in requests)
+            {
+                <tr>
+                    <td>@(r.Client?.FullName ?? "—")</td>
+                    <td>@r.Title</td>
+                    <td>@r.Description</td>
+                    <td>
+                        <button class="btn btn-success btn-sm" @onclick="() => Accept(r.Id)">Accepter</button>
+                        <button class="btn btn-danger btn-sm" @onclick="() => Reject(r.Id)">Refuser</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    List<ClientRequestDto>? requests;
+
+    protected override async Task OnInitializedAsync() => await Load();
+
+    async Task Load()
+    {
+        requests = await RequestService.GetPendingRequests();
+    }
+
+    async Task Accept(int id)
+    {
+        await RequestService.Accept(id);
+        await Load();
+    }
+
+    async Task Reject(int id)
+    {
+        await RequestService.Reject(id);
+        await Load();
+    }
+}

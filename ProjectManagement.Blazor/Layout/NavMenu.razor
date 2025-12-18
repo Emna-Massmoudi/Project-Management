@@ -1,0 +1,327 @@
+﻿@inject NavigationManager Nav
+@inject AuthService Auth
+
+<div class="sidebar @(isCollapsed ? "collapsed" : "")">
+
+    <!-- HEADER -->
+    <div class="sidebar-header">
+        <div class="logo">@(!isCollapsed ? "PM System" : "PM")</div>
+
+        <button class="collapse-btn" @onclick="ToggleSidebar">
+            <i class="fas @(isCollapsed ? "fa-chevron-right" : "fa-chevron-left")"></i>
+        </button>
+    </div>
+
+    <!-- USER INFO -->
+    @if (isAuthenticated)
+    {
+        <div class="user-block">
+            <i class="fas fa-user-circle avatar"></i>
+
+            @if (!isCollapsed)
+            {
+                <div class="user-meta">
+                    <div class="user-name">@fullName</div>
+                    <div class="user-role">@role</div>
+                </div>
+            }
+        </div>
+    }
+
+    <!-- MENU -->
+    <ul class="menu">
+
+        <li>
+            <NavLink href="/" class="menu-link">
+                <i class="fas fa-home"></i>
+                @if (!isCollapsed)
+                {
+                    <span>Accueil</span>
+                }
+            </NavLink>
+        </li>
+
+        @if (!isAuthenticated)
+        {
+            <li>
+                <NavLink href="/login" class="menu-link">
+                    <i class="fas fa-sign-in-alt"></i>
+                    @if (!isCollapsed)
+                    {
+                        <span>Se connecter</span>
+                    }
+                </NavLink>
+            </li>
+        }
+
+        @if (isAuthenticated)
+        {
+            @if (role == "Admin")
+            {
+                @if (!isCollapsed)
+                {
+                    <li class="menu-title">Administration</li>
+                }
+
+                <li>
+                    <NavLink href="/admin/dashboard" class="menu-link">
+                        <i class="fas fa-chart-line"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Dashboard</span>
+                        }
+                    </NavLink>
+                </li>
+
+                <li>
+                    <NavLink href="/admin/requests" class="menu-link">
+                        <i class="fas fa-envelope-open-text"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Demandes clients</span>
+                        }
+                    </NavLink>
+                </li>
+
+                <li>
+                    <NavLink href="/admin/projects" class="menu-link">
+                        <i class="fas fa-diagram-project"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Projets</span>
+                        }
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink href="/admin/tasks" class="menu-link">
+                        <i class="fas fa-tasks"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Tâches</span>
+                        }
+                    </NavLink>
+                </li>
+
+
+
+                <li>
+                    <NavLink href="/admin/users" class="menu-link">
+                        <i class="fas fa-users"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Utilisateurs</span>
+                        }
+                    </NavLink>
+                </li>
+            }
+
+            @if (role == "Client")
+            {
+                @if (!isCollapsed)
+                {
+                    <li class="menu-title">Espace Client</li>
+                }
+
+                <li>
+                    <NavLink href="/client/create-request" class="menu-link">
+                        <i class="fas fa-plus-circle"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Nouvelle demande</span>
+                        }
+                    </NavLink>
+                </li>
+
+                <li>
+                    <NavLink href="/client/requests" class="menu-link">
+                        <i class="fas fa-folder-open"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Mes demandes</span>
+                        }
+                    </NavLink>
+                </li>
+            }
+
+            @if (role == "Collaborator")
+            {
+                @if (!isCollapsed)
+                {
+                    <li class="menu-title">Collaborateur</li>
+                }
+
+                <li>
+                    <NavLink href="/collab/tasks" class="menu-link">
+                        <i class="fas fa-clipboard-check"></i>
+                        @if (!isCollapsed)
+                        {
+                            <span>Mes tâches</span>
+                        }
+                    </NavLink>
+                </li>
+            }
+
+            <li class="logout-item">
+                <button class="btn-logout" @onclick="Logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    @if (!isCollapsed)
+                    {
+                        <span>Déconnexion</span>
+                    }
+                </button>
+            </li>
+        }
+    </ul>
+</div>
+
+@code {
+    bool isCollapsed = false;
+    bool isAuthenticated = false;
+
+    string? role;
+    string? fullName;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Auth.OnAuthStateChanged += RefreshMenu;
+        await LoadUserData();
+    }
+
+    private async Task LoadUserData()
+    {
+        role = await Auth.GetRole();
+        fullName = await Auth.GetFullName();
+        isAuthenticated = !string.IsNullOrEmpty(await Auth.GetToken());
+    }
+
+    private async void RefreshMenu()
+    {
+        await LoadUserData();
+        InvokeAsync(StateHasChanged);
+    }
+
+    void ToggleSidebar() => isCollapsed = !isCollapsed;
+
+    async Task Logout()
+    {
+        await Auth.Logout();
+        Nav.NavigateTo("/login", true);
+    }
+}
+<style>
+
+    .sidebar {
+        width: 250px;
+        height: 100vh;
+        background: #1f1f2e;
+        color: white;
+        padding: 15px;
+        overflow: hidden;
+        transition: width .25s ease;
+        box-shadow: 3px 0 10px rgba(0,0,0,0.2);
+    }
+
+        .sidebar.collapsed {
+            width: 85px;
+        }
+
+    /* HEADER */
+    .sidebar-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+    }
+
+    .logo {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .collapse-btn {
+        color: #bbb;
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+    }
+
+    /* USER BLOCK */
+    .user-block {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+        padding: 10px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 10px;
+    }
+
+    .avatar {
+        font-size: 35px;
+    }
+
+    .user-meta .user-name {
+        font-weight: bold;
+    }
+
+    .user-meta .user-role {
+        font-size: 12px;
+        opacity: 0.8;
+    }
+
+    /* MENU */
+    .menu {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .menu-title {
+        font-size: 12px;
+        text-transform: uppercase;
+        margin: 15px 0 5px;
+        color: #8e8eff;
+        opacity: .8;
+    }
+
+    .menu-link {
+        padding: 12px;
+        display: flex;
+        gap: 12px;
+        border-radius: 8px;
+        color: #d4d4e0;
+        text-decoration: none;
+        align-items: center;
+        transition: .2s;
+    }
+
+        .menu-link i {
+            width: 20px;
+            text-align: center;
+        }
+
+        .menu-link:hover {
+            background: #2e2e46;
+            color: white;
+        }
+
+        .menu-link.active {
+            background: #4c4cff;
+            color: white !important;
+        }
+
+    /* LOGOUT */
+    .btn-logout {
+        width: 100%;
+        padding: 12px;
+        background: #d9534f;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        cursor: pointer;
+    }
+
+        .btn-logout:hover {
+            background: #b94643;
+        }
+</style>

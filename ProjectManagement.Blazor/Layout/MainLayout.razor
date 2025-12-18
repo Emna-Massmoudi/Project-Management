@@ -1,0 +1,22 @@
+﻿@inherits LayoutComponentBase
+
+<div class="page">
+    <NavMenu />   @* >>> Ton menu direct, sans double sidebar *@
+
+    <div class="main">
+        @Body
+    </div>
+</div>
+
+<style>
+    .page {
+        display: flex;
+        min-height: 100vh;
+    }
+
+    .main {
+        flex: 1;
+        padding: 20px;
+        background: #f5f5f5;
+    }
+</style>

@@ -1,0 +1,98 @@
+﻿@page "/client/requests"
+@using ProjectManagement.Blazor.DTO
+@inject ClientRequestService RequestService
+@inject TaskService TaskService
+@inject AuthService Auth
+
+<RoleGuard RequiredRole="Client" />
+
+<h3>Mes demandes</h3>
+
+@if (requests == null)
+{
+    <p>Chargement...</p>
+}
+else if (!requests.Any())
+{
+    <p>Aucune demande trouvée.</p>
+}
+else
+{
+    <table class="table align-middle">
+        <thead>
+            <tr>
+                <th>Titre</th>
+                <th>Description</th>
+                <th>Avancement du projet</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var r in requests)
+            {
+                <tr>
+                    <td>@r.Title</td>
+                    <td>@r.Description</td>
+                    <td>
+                        @{
+                            
+                            if (r.ProjectId.HasValue &&
+                            projectProgress.TryGetValue(r.ProjectId.Value, out var progress))
+                            {
+                                if (progress >= 100)
+                                {
+                                    <span class="badge bg-success">Projet terminé</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-warning">
+                                        En cours (@progress %)
+                                    </span>
+                                }
+                            }
+                            else
+                            {
+                                <span class="text-muted">—</span>
+                            }
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<ClientRequestDto>? requests;
+    private Dictionary<int, int> projectProgress = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        var id = await Auth.GetUserId() ?? 0;
+        requests = await RequestService.GetMyRequests(id);
+
+        if (requests == null)
+            return;
+
+        foreach (var r in requests)
+        {
+            if (r.ProjectId.HasValue)
+            {
+                int projectId = r.ProjectId.Value;
+
+                if (!projectProgress.ContainsKey(projectId))
+                {
+                    try
+                    {
+                        int progress = await TaskService.GetProjectProgress(projectId);
+                        projectProgress[projectId] = progress;
+                    }
+                    catch
+                    {
+                        projectProgress[projectId] = 0;
+                    }
+                }
+            }
+        }
+    }
+}

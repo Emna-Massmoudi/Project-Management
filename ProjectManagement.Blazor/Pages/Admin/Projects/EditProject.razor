@@ -1,0 +1,113 @@
+﻿@page "/admin/projects/edit/{id:int}"
+@using ProjectManagement.Blazor.DTO
+@inject ProjectService ProjectService
+@inject NavigationManager Nav
+
+<RoleGuard RequiredRole="Admin" />
+
+<h3>Modifier projet</h3>
+
+@if (loading)
+{
+    <p>Chargement...</p>
+}
+else if (project == null)
+{
+    <p class="text-danger">Projet introuvable.</p>
+}
+else
+{
+    <div class="card p-4" style="max-width:600px">
+        <div class="mb-3">
+            <label>Nom du projet</label>
+            <input class="form-control" @bind="project.Name" />
+        </div>
+
+        <div class="mb-3">
+            <label>Description</label>
+            <textarea class="form-control" rows="3" @bind="project.Description"></textarea>
+        </div>
+
+        <div class="mb-3">
+            <label>Statut</label>
+            <select class="form-select" @bind="project.Status">
+                <option value="Pending">En attente</option>
+                <option value="InProgress">En cours</option>
+                <option value="Completed">Terminé</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label>Progression (%)</label>
+            <input type="number" class="form-control"
+                   min="0" max="100"
+                   @bind="project.Progress" />
+        </div>
+
+        <button class="btn btn-success" @onclick="Save">Enregistrer</button>
+        <button class="btn btn-secondary ms-2" @onclick="Cancel">Annuler</button>
+
+        @if (error != null)
+        {
+            <p class="text-danger mt-2">@error</p>
+        }
+    </div>
+}
+
+@code {
+    [Parameter] public int id { get; set; }
+
+    ProjectDto? project;
+    bool loading = true;
+    string? error;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var project = await ProjectService.GetById(id);
+
+
+        if (project == null)
+        {
+            loading = false;
+            return;
+        }
+
+        // Sécurise la navigation interne :
+        project.Client ??= new UserDto();
+        project.AssignedUser ??= new UserDto();
+
+        loading = false;
+    }
+
+    async Task Save()
+    {
+        error = null;
+
+        if (string.IsNullOrWhiteSpace(project.Name))
+        {
+            error = "Le nom du projet est obligatoire.";
+            return;
+        }
+
+        if (project.Progress < 0 || project.Progress > 100)
+        {
+            error = "La progression doit être entre 0 et 100.";
+            return;
+        }
+
+        bool ok = await ProjectService.Update(project);
+
+        if (!ok)
+        {
+            error = "Erreur lors de la mise à jour.";
+            return;
+        }
+
+        Nav.NavigateTo("/admin/projects");
+    }
+
+    void Cancel()
+    {
+        Nav.NavigateTo("/admin/projects");
+    }
+}

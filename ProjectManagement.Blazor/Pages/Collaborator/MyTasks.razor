@@ -1,0 +1,97 @@
+﻿@page "/collab/tasks"
+@using ProjectManagement.Blazor.DTO
+@using metier
+@inject TaskService TaskService
+@inject NavigationManager Nav
+
+<RoleGuard RequiredRole="Collaborator" />
+
+<h3>Mes tâches</h3>
+
+@if (tasks == null)
+{
+    <p>Chargement...</p>
+}
+else if (!tasks.Any())
+{
+    <p>Aucune tâche assignée.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Tâche</th>
+                <th>Projet</th>
+                <th>Statut</th>
+                <th>Discussion</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var t in tasks)
+            {
+                <tr>
+                    <td>@t.Title</td>
+                    <td>@(t.ProjectName ?? "—")</td>
+
+                    <td>
+                        <select class="form-select"
+                                value="@t.Status"
+                                @onchange="e => ChangeStatus(t, e.Value?.ToString())">
+                            @foreach (var s in StatusList)
+                            {
+                                <option value="@s">@s</option>
+                            }
+                        </select>
+
+                    </td>
+
+
+                    <td>
+                        <button class="btn btn-sm btn-outline-primary"
+                                @onclick="@(() => Nav.NavigateTo($"/collab/tasks/{t.Id}"))">
+                            💬 Discussion
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<TaskDto>? tasks;
+
+    private readonly List<TaskState> StatusList = new()
+    {
+        TaskState.ToDo,
+        TaskState.InProgress,
+        TaskState.AlmostDone,
+        TaskState.Done
+    };
+
+    protected override async Task OnInitializedAsync()
+    {
+        tasks = await TaskService.GetMyTasks();
+    }
+
+    private async Task ChangeStatus(TaskDto task, string? newValue)
+    {
+        if (string.IsNullOrWhiteSpace(newValue))
+            return;
+
+        var newStatus = Enum.Parse<TaskState>(newValue);
+
+        if (task.Status == newStatus)
+            return;
+
+        task.Status = newStatus;
+
+        await TaskService.UpdateStatus(task.Id, newStatus);
+
+        // 🔁 recharge pour récupérer la progression calculée par l’API
+        tasks = await TaskService.GetMyTasks();
+    }
+
+}

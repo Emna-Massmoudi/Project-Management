@@ -1,0 +1,493 @@
+﻿@page "/admin/dashboard"
+@using ProjectManagement.Blazor.DTO
+@inject ClientRequestService RequestService
+@inject ProjectService ProjectService
+@inject UserService UserService
+
+<RoleGuard RequiredRole="Admin" />
+
+<h2 class="title">Tableau de bord - Admin</h2>
+
+@if (isLoading)
+{
+    <p>Chargement...</p>
+}
+else
+{
+    <div class="dashboard-grid">
+
+        <div class="card stat">
+            <h3>@pendingRequests</h3>
+            <p>Demandes en attente</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@projectCount</h3>
+            <p>Projets</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@userCount</h3>
+            <p>Utilisateurs</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@clientCount</h3>
+            <p>Clients</p>
+        </div>
+
+        <div class="card stat">
+            <h3>@collabCount</h3>
+            <p>Collaborateurs</p>
+        </div>
+    </div>
+
+    <hr />
+
+    <h3>📌 Dernières demandes clients</h3>
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Titre</th>
+                    <th>Client</th>
+                    <th class="text-center">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var r in latestRequests)
+                {
+                    <tr>
+                        <td class="title-cell">@r.Title</td>
+                        <td>@r.Client.FullName</td>
+                        <td class="text-center"><span class="status-badge status-@GetStatusClass(r.Status)">@r.Status</span></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <h3>📌 Derniers projets</h3>
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Nom</th>
+                    <th>Client</th>
+                    <th class="text-center">Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var p in latestProjects)
+                {
+                    <tr>
+                        <td class="title-cell">@p.Name</td>
+                        <td>@p.Client.FullName</td>
+                        <td class="text-center"><span class="status-badge status-@GetStatusClass(p.Status)">@p.Status</span></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+@code {
+    bool isLoading = true;
+
+    int pendingRequests;
+    int projectCount;
+    int userCount;
+    int clientCount;
+    int collabCount;
+
+    List<ClientRequestDto> latestRequests = new();
+    List<ProjectDto> latestProjects = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        // ========== COUNT ==========
+        var pendingList = await RequestService.GetPendingRequests();
+        pendingRequests = pendingList.Count;
+
+        var projects = await ProjectService.GetAll();
+
+        projectCount = projects.Count;
+
+        var users = await UserService.GetAllUsers();
+        userCount = users.Count;
+
+        clientCount = users.Count(u => u.Role == "Client");
+        collabCount = users.Count(u => u.Role == "Collaborator");
+
+        // ========== LATEST REQUESTS ==========
+        latestRequests = pendingList
+            .OrderByDescending(r => r.Id)
+            .Take(5)
+            .ToList();
+
+        // ========== LATEST PROJECTS ==========
+        latestProjects = projects
+            .OrderByDescending(p => p.Id)
+            .Take(5)
+            .ToList();
+
+        isLoading = false;
+    }
+
+    private string GetStatusClass(string status)
+    {
+        if (string.IsNullOrEmpty(status)) return "default";
+        
+        status = status.ToLower();
+        
+        if (status.Contains("pending") || status.Contains("en attente"))
+            return "pending";
+        
+        if (status.Contains("approved") || status.Contains("approuvé"))
+            return "approved";
+        
+        if (status.Contains("rejected") || status.Contains("rejeté"))
+            return "rejected";
+        
+        if (status.Contains("in progress") || status.Contains("en cours") || status.Contains("inprogress"))
+            return "inprogress";
+        
+        if (status.Contains("completed") || status.Contains("terminé"))
+            return "completed";
+        
+        return "default";
+    }
+}
+
+<style>
+    /* Titre principal */
+    .title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: #1a202c;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.75rem;
+        position: relative;
+    }
+
+        .title::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            border-radius: 2px;
+        }
+
+    /* Grille de statistiques - cartes réduites */
+    .dashboard-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 1.25rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .stat {
+        padding: 1.5rem 1.25rem;
+        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        border-radius: 14px;
+        text-align: center;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+        border: 1px solid rgba(0, 0, 0, 0.04);
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+    }
+
+        .stat:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        .stat::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            border-radius: 14px 14px 0 0;
+        }
+
+        .stat:nth-child(2)::before {
+            background: linear-gradient(90deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .stat:nth-child(3)::before {
+            background: linear-gradient(90deg, #4ade80 0%, #22d3ee 100%);
+        }
+
+        .stat:nth-child(4)::before {
+            background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+        }
+
+        .stat:nth-child(5)::before {
+            background: linear-gradient(90deg, #60a5fa 0%, #3b82f6 100%);
+        }
+
+    .stat h3 {
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin: 0 0 0.4rem 0;
+        background: linear-gradient(135deg, #1a202c 0%, #4a5568 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        line-height: 1;
+    }
+
+    .stat p {
+        margin: 0;
+        font-size: 0.9rem;
+        color: #718096;
+        font-weight: 500;
+        letter-spacing: 0.2px;
+    }
+
+    /* Séparateur */
+    hr {
+        margin: 2.5rem 0;
+        border: none;
+        height: 1px;
+        background: linear-gradient(90deg, transparent 0%, #e2e8f0 50%, transparent 100%);
+    }
+
+    /* Sous-titres des sections */
+    h3 {
+        font-size: 1.35rem;
+        font-weight: 600;
+        color: #1a202c;
+        margin: 2rem 0 1.25rem 0;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+    }
+
+        h3::before {
+            font-size: 1.6rem;
+        }
+
+    /* Conteneur de table responsive */
+    .table-responsive {
+        overflow-x: auto;
+        border-radius: 12px;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+        background: white;
+        margin-bottom: 2rem;
+    }
+
+    /* Tables améliorées */
+    .table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 0;
+        min-width: 600px;
+    }
+
+        .table thead {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+        }
+
+        .table th {
+            padding: 1rem 1.25rem;
+            text-align: left;
+            font-weight: 600;
+            color: #4a5568;
+            border-bottom: 2px solid #e2e8f0;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+
+        .table td {
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid #edf2f7;
+            color: #2d3748;
+            font-weight: 500;
+            vertical-align: middle;
+        }
+
+        .table tbody tr {
+            transition: background-color 0.2s ease;
+        }
+
+            .table tbody tr:hover {
+                background-color: #f7fafc;
+            }
+
+            .table tbody tr:last-child td {
+                border-bottom: none;
+            }
+
+    /* Cellule de titre */
+    .title-cell {
+        max-width: 250px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    /* Badges de statut */
+    .status-badge {
+        display: inline-block;
+        padding: 0.4rem 1rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+       
+        text-align: center;
+        min-width: 100px;
+        line-height: 1.4;
+    }
+
+    .status-pending {
+        background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+    }
+
+    .status-approved {
+        background: linear-gradient(135deg, #4ade80 0%, #22d3ee 100%);
+    }
+
+    .status-rejected {
+        background: linear-gradient(135deg, #f87171 0%, #ef4444 100%);
+    }
+
+    .status-inprogress {
+        background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+    }
+
+    .status-completed {
+        background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    }
+
+    .status-default {
+        background: linear-gradient(135deg, #9ca3af 0%, #6b7280 100%);
+    }
+
+    /* Centrage du texte */
+    .text-center {
+        text-align: center !important;
+    }
+
+    /* Style pour le texte de chargement */
+    p {
+        text-align: center;
+        padding: 2.5rem;
+        color: #718096;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+
+    /* Animation d'entrée */
+    .dashboard-grid,
+    .table-responsive {
+        animation: fadeInUp 0.4s ease-out;
+    }
+
+    @@keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(15px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Responsive */
+    @@media (max-width: 1200px) {
+        .dashboard-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @@media (max-width: 768px) {
+        .dashboard-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .stat {
+            padding: 1.25rem 1rem;
+        }
+
+            .stat h3 {
+                font-size: 2rem;
+            }
+
+        h3 {
+            font-size: 1.2rem;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        .title {
+            font-size: 1.6rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .table th,
+        .table td {
+            padding: 0.875rem 1rem;
+            font-size: 0.85rem;
+        }
+
+        .status-badge {
+            padding: 0.35rem 0.8rem;
+            font-size: 0.75rem;
+            min-width: 85px;
+        }
+    }
+
+    @@media (max-width: 480px) {
+        .dashboard-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.875rem;
+        }
+
+        .stat {
+            padding: 1.1rem 0.875rem;
+        }
+
+            .stat h3 {
+                font-size: 1.8rem;
+            }
+
+            .stat p {
+                font-size: 0.85rem;
+            }
+
+        h3 {
+            font-size: 1.1rem;
+            margin: 1.25rem 0 0.875rem 0;
+        }
+
+        .title {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+        }
+
+        .table th,
+        .table td {
+            padding: 0.75rem;
+            font-size: 0.8rem;
+        }
+
+        .status-badge {
+            padding: 0.3rem 0.7rem;
+            font-size: 0.7rem;
+            min-width: 75px;
+        }
+    }
+</style>

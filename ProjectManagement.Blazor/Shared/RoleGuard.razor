@@ -1,0 +1,31 @@
+﻿@inject AuthService Auth
+@inject NavigationManager Nav
+@namespace ProjectManagement.Blazor.Shared
+
+@if (!checkedRole)
+{
+    <p>Vérification des droits...</p>
+}
+else if (!isAllowed)
+{
+    <p>Redirection...</p>
+}
+
+@code {
+    [Parameter] public string RequiredRole { get; set; } = "";
+    bool checkedRole = false;
+    bool isAllowed = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var role = await Auth.GetRole();
+
+        if (string.IsNullOrEmpty(role) || role != RequiredRole)
+        {
+            isAllowed = false;
+            Nav.NavigateTo("/login", true);
+        }
+
+        checkedRole = true;
+    }
+}
